@@ -1,0 +1,20 @@
+{
+  "name": "kangnam-schedule-helper",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "강남대학교 학생을 위한 과제·시험 일정 관리 도우미 MVP",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8"
+  }
+}
